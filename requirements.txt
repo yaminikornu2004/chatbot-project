@@ -1,0 +1,8 @@
+flask==2.3.3
+chatterbot==1.0.4
+chatterbot-corpus==1.2.0
+nltk==3.8.1
+spacy==3.7.2
+sqlalchemy==1.4.52
+gunicorn==21.2.0
+pytz==2023.3
